@@ -47,3 +47,7 @@ apps/web/app/playground/lib/
 
 # Cursor rules (design system docs)
 .cursor/rules/animation-feeling-rules.mdc
+
+# graphify local build files
+graphify-out/cache/
+graphify-out/.graphify_root
